@@ -81,3 +81,7 @@ The diagram shows thirteen skills, and this first version has five. The others a
 - Easing and duration values start from [IBM Carbon](https://carbondesignsystem.com/elements/motion/overview/), adapted for keyframes.
 - The speech cutting rules draw on [video-use](https://github.com/browser-use/video-use) (MIT).
 - The flash limit comes from WCAG 2.2, guideline 2.3.1.
+
+## License
+
+[MIT](LICENSE)
