@@ -1,0 +1,12 @@
+{
+  "name": "creative-systems",
+  "description": "A small system for making videos and motion design with Claude",
+  "owner": { "name": "Desmond Du" },
+  "plugins": [
+    {
+      "name": "creative-systems",
+      "source": "./",
+      "description": "Setup, edit, motion, review and results skills, with starter files for your rules and your look"
+    }
+  ]
+}
